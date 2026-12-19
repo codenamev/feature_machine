@@ -6,3 +6,6 @@ gemspec
 
 gem "pg"
 gem "minitest"
+
+# Checks Gemfile.lock for known vulnerabilities; CI runs it.
+gem "bundler-audit", require: false
