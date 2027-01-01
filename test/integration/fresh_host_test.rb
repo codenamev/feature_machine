@@ -124,8 +124,8 @@ class FeatureMachine::FreshHostTest < ActionDispatch::IntegrationTest
   test "models configured without provider keys degrade instead of failing" do
     saved = %i[embedding_model drafter_model judgment_model].index_with { |key| @config.public_send(key) }
     @config.embedding_model = "text-embedding-3-small"
-    @config.drafter_model   = "gpt-4.1-mini"
-    @config.judgment_model  = "gpt-4.1-mini"
+    @config.drafter_model   = "gpt-6-luna"
+    @config.judgment_model  = "gpt-6-luna"
 
     perform_enqueued_jobs do
       post "/feature-requests", params: { feature_request: { title: "Dark mode for the dashboard" } }, headers: as(:one)

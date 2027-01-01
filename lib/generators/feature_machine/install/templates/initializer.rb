@@ -42,7 +42,7 @@ FeatureMachine.configure do |config|
   # config.embedding_model = "text-embedding-3-small"
 
   # Any RubyLLM chat model drafts work-item specs; nil drafts a plain digest.
-  # config.drafter_model     = "gpt-4.1-mini"
+  # config.drafter_model     = "gpt-6-luna"
   # config.drafter_provider  = :openai
   # config.drafter_fallbacks = []
 
